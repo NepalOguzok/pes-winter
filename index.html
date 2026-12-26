@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf6ef">
+  <meta name="description" content="Пес — зимова колекція аксесуарів для котів і собак. Бандани, нашийники, шлейки, светри та лежаки. Демонстраційний каталог.">
+  <title>Пес — новорічний зоомагазин</title>
+  <link rel="icon" href="icons/paw.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/lora-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/lora-cyrillic-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip" href="#catalog">До каталогу</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#top" aria-label="Пес — на початок">
+        <span><picture><source media="(max-width: 760px)" srcset="icons/paw-small.svg"><img src="icons/paw.svg" alt=""></picture></span>Пес
+      </a>
+      <nav aria-label="Головна навігація">
+        <a href="#catalog">Каталог</a>
+        <button class="bag" aria-haspopup="dialog" aria-controls="cart" disabled>
+          <img src="icons/bag.svg" alt="">Кошик <span id="count" aria-live="polite">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="title">
+      <div class="intro">
+        <p class="season"><img src="icons/dot.svg" alt="">Зимова колекція</p>
+        <h1 id="title">Свята для тих, <em>у кого лапи</em></h1>
+        <p class="lead">Новорічні аксесуари для котів і собак</p>
+        <a class="primary" href="#catalog">Переглянути каталог</a>
+      </div>
+      <img class="portrait" src="images/hero.jpg" width="1400" height="1120" alt="Пес у червоній бандані на тлі новорічних вогників" fetchpriority="high">
+    </section>
+    <section id="catalog" aria-labelledby="catalog-title" tabindex="-1">
+      <div class="catalog-head">
+        <div>
+          <h2 id="catalog-title">Каталог</h2>
+          <p>Святкові дрібниці для зимових прогулянок і затишку вдома.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Фільтр за улюбленцем">
+          <button data-pet="all" aria-pressed="true">Усі</button>
+          <button data-pet="cat" aria-pressed="false">Для котів</button>
+          <button data-pet="dog" aria-pressed="false">Для собак</button>
+        </div>
+      </div>
+      <noscript>Увімкніть JavaScript для роботи фільтрів та кошика.</noscript>
+      <p id="notice" class="notice" role="status"></p>
+      <p class="sr-only" id="results" role="status"></p>
+      <ul class="grid" aria-label="Товари">
+        <li class="card" data-category="both">
+          <div class="photo">
+            <img src="images/bandana.jpg" width="1080" height="780" loading="lazy" alt="Коргі в червоно-зеленій бандані зі сніжинками">
+          </div>
+          <div class="info">
+            <p>Для котів і собак</p>
+            <h3>Бандана зі сніжинками</h3>
+          </div>
+          <div class="buy">
+            <strong>249 ₴</strong>
+            <button class="add" data-id="bandana" aria-label="До кошика — Бандана зі сніжинками" aria-haspopup="dialog">До кошика</button>
+          </div>
+        </li>
+        <li class="card" data-category="cat">
+          <div class="photo">
+            <img src="images/collar.jpg" width="1080" height="780" loading="lazy" alt="Смугастий кіт у зеленому нашийнику">
+          </div>
+          <div class="info">
+            <p>Для котів</p>
+            <h3>Оксамитовий нашийник</h3>
+          </div>
+          <div class="buy">
+            <strong>319 ₴</strong>
+            <button class="add" data-id="collar" aria-label="До кошика — Оксамитовий нашийник" aria-haspopup="dialog">До кошика</button>
+          </div>
+        </li>
+        <li class="card" data-category="both">
+          <div class="photo">
+            <img src="images/tag.jpg" width="1080" height="780" loading="lazy" alt="Золотистий адресник на червоному нашийнику собаки">
+          </div>
+          <div class="info">
+            <p>Для котів і собак</p>
+            <h3>Адресник «Зірка»</h3>
+          </div>
+          <div class="buy">
+            <strong>179 ₴</strong>
+            <button class="add" data-id="tag" aria-label="До кошика — Адресник «Зірка»" aria-haspopup="dialog">До кошика</button>
+          </div>
+        </li>
+        <li class="card" data-category="dog">
+          <div class="photo">
+            <img src="images/harness.jpg" width="1080" height="780" loading="lazy" alt="Руда такса в темно-зеленій шлейці">
+          </div>
+          <div class="info">
+            <p>Для собак</p>
+            <h3>Хвойна шлейка</h3>
+          </div>
+          <div class="buy">
+            <strong>489 ₴</strong>
+            <button class="add" data-id="harness" aria-label="До кошика — Хвойна шлейка" aria-haspopup="dialog">До кошика</button>
+          </div>
+        </li>
+        <li class="card" data-category="dog">
+          <div class="photo">
+            <img src="images/sweater.jpg" width="1080" height="780" loading="lazy" alt="Бордер-колі у святковому червоному светрі">
+          </div>
+          <div class="info">
+            <p>Для собак</p>
+            <h3>Зимовий светр</h3>
+          </div>
+          <div class="buy">
+            <strong>599 ₴</strong>
+            <button class="add" data-id="sweater" aria-label="До кошика — Зимовий светр" aria-haspopup="dialog">До кошика</button>
+          </div>
+        </li>
+        <li class="card" data-category="cat">
+          <div class="photo">
+            <img src="images/bed.jpg" width="1080" height="780" loading="lazy" alt="Кіт відпочиває на пухнастому лежаку">
+          </div>
+          <div class="info">
+            <p>Для котів</p>
+            <h3>М’який лежак</h3>
+          </div>
+          <div class="buy">
+            <strong>749 ₴</strong>
+            <button class="add" data-id="bed" aria-label="До кошика — М’який лежак" aria-haspopup="dialog">До кошика</button>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap bar">
+      <a class="brand" href="#top" aria-label="Пес — на початок"><span><img src="icons/paw-small.svg" alt=""></span>Пес</a>
+    </div>
+  </footer>
+  <dialog id="cart" aria-labelledby="cart-title">
+    <div class="panel">
+      <div class="cart-head">
+        <h2 id="cart-title">Кошик</h2>
+        <button class="round" data-close aria-label="Закрити кошик" autofocus><img src="icons/close.svg" alt=""></button>
+      </div>
+      <div id="empty">
+        <span class="badge"><img src="icons/bag-large.svg" alt=""></span>
+        <h3>Кошик порожній</h3>
+        <p>Додайте аксесуари, які сподобалися.</p>
+        <button data-close class="primary">Продовжити перегляд</button>
+      </div>
+      <div id="filled" hidden>
+        <ul id="lines" aria-label="Товари в кошику"></ul>
+        <div class="total"><span>Разом</span><strong id="sum" aria-live="polite"></strong></div>
+      </div>
+      <p id="cart-status" role="status" class="notice"></p>
+    </div>
+  </dialog>
+  <template id="line">
+    <li class="line">
+      <img class="thumb" width="74" height="72" alt="">
+      <div class="line-info">
+        <h3></h3>
+        <p></p>
+        <div class="actions">
+          <div class="stepper">
+            <button class="round" data-action="decrease"><img src="icons/minus.svg" alt=""></button>
+            <span></span>
+            <button class="round" data-action="increase"><img src="icons/plus.svg" alt=""></button>
+          </div>
+          <button class="remove" data-action="remove">Видалити</button>
+        </div>
+      </div>
+    </li>
+  </template>
+</body>
+</html>
